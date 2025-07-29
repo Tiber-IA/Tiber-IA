@@ -1,17 +1,36 @@
- Olá, eu sou o @Tiber-IA
+ About Me
 
- Estou interessado em aprender sobre desenvolvimento de software e criar projetos legais.
+I'm a **graphic designer** with solid experience in crafting **logos**, **custom artwork**, and delivering professional results using **CorelDRAW 2018**.
+Currently diving into **short-form video editing** with a focus on dynamic cuts and creative captions using **DaVinci Resolve**.
+I also create **AI-generated images** (Midjourney, DALL·E, etc.), pushing boundaries in digital art.
+Learning **programming** to broaden my creative and technical toolkit.
 
-Atualmente, estou aprendendo Python e os fundamentos de desenvolvimento web.
+---
 
-Quero colaborar em projetos para iniciantes, ganhar experiência e crescer como programador.
+### What I Work On
 
-Como me encontrar: Você pode me enviar uma mensagem aqui ou um e-mail para novaiwilliam712@gmail.com
+* Logo design & visual identity
+* Custom designs for social media and personalized products
+* Short videos with smart edits and captions
+* AI-powered image generation
+* Automation and basic web design (HTML & CSS)
+* Advanced work in CorelDRAW
 
-⚡ Curiosidade: Comecei a aprender programação porque adoro resolver quebra-cabeças e desafios!
+---
 
+### Currently Exploring
 
-<!---
-Tiber-IA/Tiber-IA is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+* Front-end development (HTML, CSS)
+* YouTube overlays and thumbnails
+* Creative workflows with DaVinci Resolve
+* AI + design integrations
+
+---
+
+### Contact
+
+**Email:** [novaiwilliam712@gmail.com](mailto:novaiwilliam712@gmail.com)
+
+---
+
+Se quiser, posso te mandar isso formatado como `README.md` também. Deseja?
