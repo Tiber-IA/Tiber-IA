@@ -1,36 +1,39 @@
- About Me
+<p align="center">
+  <img src="./terminal.svg" width="760" alt="Terminal do Tiber: iniciante em programação, com foco em JavaScript, HTML e CSS, usando VS Code no Windows 11 para criar sites e aplicativos" />
+</p>
 
-I'm a **graphic designer** with solid experience in crafting **logos**, **custom artwork**, and delivering professional results using **CorelDRAW 2018**.
-Currently diving into **short-form video editing** with a focus on dynamic cuts and creative captions using **DaVinci Resolve**.
-I also create **AI-generated images** (Midjourney, DALL·E, etc.), pushing boundaries in digital art.
-Learning **programming** to broaden my creative and technical toolkit.
+## `$ cat sobre.md`
 
----
+Estou aprendendo a programar do zero, começando por JavaScript. Quero criar sites e aplicativos, e este perfil mostra meu caminho desde a primeira linha de código.
 
-### What I Work On
+## `$ cat tiber.js`
 
-* Logo design & visual identity
-* Custom designs for social media and personalized products
-* Short videos with smart edits and captions
-* AI-powered image generation
-* Automation and basic web design (HTML & CSS)
-* Advanced work in CorelDRAW
+```js
+const tiber = {
+  nivel: "iniciante",
+  estudando: ["HTML", "CSS", "JavaScript"],
+  ferramentas: ["VS Code", "Node.js", "Prettier", "Live Server"],
+  objetivo: "criar sites e aplicativos",
+};
 
----
+console.log("DEU CERTO");
+```
 
-### Currently Exploring
+## `$ tree projetos/`
 
-* Front-end development (HTML, CSS)
-* YouTube overlays and thumbnails
-* Creative workflows with DaVinci Resolve
-* AI + design integrations
+```text
+projetos/
+└── meu-primeiro-site/   # lista de tarefas, projeto de estudo
+    ├── index.html       # o que aparece
+    ├── style.css        # a aparência
+    └── script.js        # o que acontece no clique
+```
 
----
+## `$ cat progresso.log`
 
-### Contact
-
-**Email:** [novaiwilliam712@gmail.com](mailto:novaiwilliam712@gmail.com)
-
----
-
-Se quiser, posso te mandar isso formatado como `README.md` também. Deseja?
+- [x] Preparar o ambiente: VS Code e Node.js
+- [x] Fazer a primeira mudança em uma página HTML
+- [ ] Personalizar as cores com CSS
+- [ ] Criar um botão que responde ao clique com JavaScript
+- [ ] Publicar meu primeiro site
+- [ ] Criar meu primeiro aplicativo
